@@ -1,0 +1,7 @@
+{
+  "coins": ["bitcoin", "ethereum", "litecoin"],
+  "currency": "usd",
+  "refresh_interval": 60,
+  "show_plot": false,
+  "ascii_chart": true
+}
